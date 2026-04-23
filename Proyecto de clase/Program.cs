@@ -128,14 +128,14 @@ namespace BibliotecaPOO
             Console.WriteLine(" BIBLIOTECA POO - 4 PRINCIPIOS POO");
             
 
-            // 1️⃣ ENCAPSULAMIENTO
-            Console.WriteLine("1️⃣ ENCAPSULAMIENTO - Lector:");
+            // 1️ ENCAPSULAMIENTO
+            Console.WriteLine("1️ ENCAPSULAMIENTO - Lector:");
             Lector lector = new Lector("María García");
             lector.PrestarLibro();
             lector.MostrarInfo();
 
-            // 2️⃣ ABSTRACCIÓN + HERENCIA + POLIMORFISMO
-            Console.WriteLine("\n2️⃣ ABSTRACCIÓN/HERENCIA/POLIMORFISMO:");
+            //  ABSTRACCIÓN + HERENCIA + POLIMORFISMO
+            Console.WriteLine("\n2️ ABSTRACCIÓN/HERENCIA/POLIMORFISMO:");
             List<MaterialBiblioteca> biblioteca = new()
             {
                 new Libro("C# Avanzado", "Juan Pérez", 450, "9781234567890"),
